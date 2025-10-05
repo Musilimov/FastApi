@@ -1,0 +1,13 @@
+version: "3.8"
+services:
+  db:
+    image: postgres:15
+    container_name: kaspi_postgres
+    environment:
+      POSTGRES_USER: kaspi_user
+      POSTGRES_PASSWORD: kaspi_pass
+      POSTGRES_DB: kaspi_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data
